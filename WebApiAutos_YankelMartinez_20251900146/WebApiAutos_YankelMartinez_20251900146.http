@@ -1,0 +1,6 @@
+@WebApiAutos_YankelMartinez_20251900146_HostAddress = http://localhost:5076
+
+GET {{WebApiAutos_YankelMartinez_20251900146_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
