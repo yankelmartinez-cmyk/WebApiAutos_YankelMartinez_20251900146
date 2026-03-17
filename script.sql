@@ -1,0 +1,14 @@
+CREATE TABLE Categorias (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nombre VARCHAR(250) NOT NULL,
+    Activo BIT DEFAULT 1 NOT NULL
+);
+
+CREATE TABLE Autos (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nombre VARCHAR(250) NOT NULL,
+    Descripcion VARCHAR(500) NOT NULL,
+    CategoriaId INT NOT NULL,
+    Activo BIT DEFAULT 1 NOT NULL,
+    FOREIGN KEY (CategoriaId) REFERENCES Categorias(Id)
+);
